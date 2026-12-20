@@ -46,7 +46,7 @@ The result is an impossible device, a controller for interacting with an abstrac
 This repository contains the research materials, documentation, and development artifacts supporting the Society V1 system.
 
 
-___Example of the Society V1 panel___ *(AI generated image made with OpenAI-ChatGPT)*
+__Example of the Society V1 panel__ *(AI generated image made with OpenAI-ChatGPT)*
 ![Panel Rendering](https://github.com/thesoundofcolor/society-v1/blob/main/images/concept/AI%20Generated%20concept%20designs/chatGPT_1.png)
 
 
