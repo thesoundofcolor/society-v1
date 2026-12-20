@@ -45,6 +45,9 @@ The result is an impossible device, a controller for interacting with an abstrac
 
 This repository contains the research materials, documentation, and development artifacts supporting the Society V1 system.
 
+![Panel Rendering](images/concept/AI Generated concept designs/chatGPT_1.png)
+
+
 # Repository
 This repository serves several functions:
 
