@@ -25,8 +25,6 @@ Start here depending on what you're looking for:
 
 ***Society V1 is a machine built to interact with a simulated abstraction of society.***
 
-Every day I sit between “this is impossible” and the fact that the math keeps suggesting it isn’t. The more I work through it, the more it hints that something real might actually come out of this if it’s done right. There is only one way to find out...
-
 Society v1 is a physical control board designed to explore an experimental simulation of societal dynamics. At first glance it appears to be nothing more than a panel of sliders, motors, and indicator displays running some kind of arithmetic in software. 
 
 In truth, it is something __stranger__: an instrument composed of 42 motorized sliders, each representing a conceptual force operating within society: poverty, agriculture, education, freedom of speech, and many others. Beneath the surface, these sliders are driven by a novel software architecture meticulously crafted to reflect how social forces cascade and interact. The weights of these influences are not formulated backwards from observed assumptions but rather grounded in, and inspired by, real empirical data.
@@ -38,6 +36,8 @@ The relationships between these variables are not arbitrarily chosen to produce 
 Under the hood, the real-world data extracted from empirical research is combined with a bit of mathematical magic. Through the use of transformation matrices, conditional non-linear algebra, activation functions, and influence-shaping mechanisms, slider movements are translated into system-wide responses grounded in observable dynamics.
 
 Of course, no machine can truly simulate a society. The complexity of human systems exceeds anything that can be captured in a finite model. Society V1 therefore approaches the problem through deliberate reduction: compressing vast social forces into structured relationships that can be manipulated and observed. 
+
+Every day I sit between “this is impossible” and the fact that the math keeps suggesting it isn’t. The more I work through it, the more it hints that something real might actually come out of this if it’s done right. There is only one way to find out...
 
 ***Math Warning:*** A lot of this sounds abstract, but the math itself is fairly simple. Each societal force is an array of values, a distribution of weighted influences pointing to every other variable, normalized between -1 and 1. We organize these arrays into an [Influence Matrix](data/Influence_Matrix/Influence%20Matrix.xlsx), which operates on the vector state of society. When we change a variable’s value by shifting it up or down, it transforms the system through matrix operations. The resulting transformation is passed through shaping functions to control how influence propagates and better reflect reality, then dampened to prevent runaway cascades and stabilize the system.
 
