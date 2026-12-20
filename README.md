@@ -46,8 +46,10 @@ The result is an impossible device, a controller for interacting with an abstrac
 This repository contains the research materials, documentation, and development artifacts supporting the Society V1 system.
 
 
-__Example of the Society V1 program__ *(Physical panel will include more asthetic elements and displays)*
+__Examples of the Society V1 program__ *(Physical panel will include more asthetic elements and displays)*
 ![Panel Rendering](https://github.com/thesoundofcolor/society-v1/blob/main/images/Screenshots/demo_program_12.20.2026.png)
+
+![Panel Rendering](https://github.com/thesoundofcolor/society-v1/blob/main/images/Screenshots/demo_program2_12.20.2026.png)
 
 
 # Repository
