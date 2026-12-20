@@ -1,7 +1,7 @@
 # Society V1: The Social Calculator
 
-**A kinetic model for the social contract.**
-*A system of interconnected variables that lets you feel how changes ripple through society.*
+**A kinetic model of the social contract.**
+*A system of interconnected variables that lets you explore and test how changes ripple through society.*
 
 ## Quick Navigation
 Start here depending on what you're looking for:
